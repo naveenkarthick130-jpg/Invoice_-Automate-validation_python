@@ -1,0 +1,140 @@
+
+INVOICE PROCESSING - VALIDATION REPORT
+=====================================
+
+Project: Automated Invoice Validation
+Internship: Python Developer Internship
+Task: Task 02 - Automate Validation
+
+1. PROJECT OBJECTIVE
+--------------------
+To validate invoice quantities and calculate invoice
+totals using Python Decimal arithmetic.
+
+2. TECHNOLOGIES USED
+--------------------
+- Python 3
+- CSV module
+- Decimal module
+- Unittest module
+- File handling
+
+3. VALIDATION TEST CASES
+------------------------
+
+TEST CASE 1: Positive Quantity
+Input:
+Quantity = 5
+Unit Price = 100.00
+
+Expected Result:
+Valid invoice.
+
+Observed Result:
+PASS - Invoice accepted.
+
+Evidence:
+test-results.png
+
+
+TEST CASE 2: Zero Quantity
+Input:
+Quantity = 0
+Unit Price = 100.00
+
+Expected Result:
+Invalid invoice.
+
+Observed Result:
+PASS - Invoice rejected.
+
+Evidence:
+test-results.png
+
+
+TEST CASE 3: Negative Quantity
+Input:
+Quantity = -3
+Unit Price = 100.00
+
+Expected Result:
+Invalid invoice.
+
+Observed Result:
+PASS - Invoice rejected.
+
+Evidence:
+test-results.png
+
+
+TEST CASE 4: Invalid Quantity
+Input:
+Quantity = abc
+Unit Price = 100.00
+
+Expected Result:
+Invalid invoice.
+
+Observed Result:
+PASS - Invoice rejected.
+
+Evidence:
+test-results.png
+
+
+TEST CASE 5: Invalid Unit Price
+Input:
+Quantity = 2
+Unit Price = invalid
+
+Expected Result:
+Invalid invoice.
+
+Observed Result:
+PASS - Invoice rejected.
+
+Evidence:
+test-results.png
+
+
+TEST CASE 6: Decimal Calculation
+Input:
+Quantity = 2
+Unit Price = 450.50
+
+Expected Result:
+Total = 901.00
+
+Observed Result:
+PASS - Total calculated as 901.00.
+
+Evidence:
+test-results.png
+
+
+4. PROJECT OUTPUTS
+------------------
+- valid-invoices.csv
+- invalid-invoices.csv
+- validation-report.txt
+
+5. ASSUMPTIONS
+--------------
+- Quantity must be an integer greater than zero.
+- Unit price must be a finite decimal greater than
+  or equal to zero.
+- All sample customer records are synthetic.
+- Invoice totals are calculated using Decimal.
+
+6. LIMITATIONS
+--------------
+- No tax calculations.
+- No discount calculations.
+- No PDF invoice extraction.
+- No database integration.
+- Currency formatting is not implemented.
+
+7. CONCLUSION
+-------------
+The program validates invoice quantities and calculates
+invoice totals using Decimal arithmetic.

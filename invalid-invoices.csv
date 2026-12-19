@@ -1,0 +1,7 @@
+row_number,invoice_id,errors
+7,INV006,Quantity must be positive
+8,INV007,Quantity must be positive
+9,INV008,Quantity must be an integer
+10,INV009,Invalid unit price
+11,INV010,Tax rate must be between 0 and 100
+13,INV012,Unit price cannot be negative

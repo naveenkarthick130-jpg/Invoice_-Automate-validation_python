@@ -1,0 +1,6 @@
+INVOICE VALIDATION REPORT
+=========================
+
+Total records: 12
+Valid records: 6
+Invalid records: 6
